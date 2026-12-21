@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+web-preview/node_modules/
+
+# Builds
+web-preview/dist/
+web-preview/playwright-report/
+web-preview/test-results/
+web-preview/blob-report/
+web-preview/e2e/screenshots/*.png
+
+# Xcode
+ios/*.xcodeproj
+ios/*.xcworkspace
+ios/DerivedData/
+ios/build/
+xcuserdata/
+*.xcuserstate
+
+# OS / editor
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Local caches
+.vite/
+coverage/
